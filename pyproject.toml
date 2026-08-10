@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "azure-generative-ai-agents"
+version = "0.1.0"
+description = "Hands-on project for Azure Generative AI & Agents training"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Rahul Shirale" }
+]
+dependencies = [
+    "azure-ai-projects>=1.0.0b1",
+    "azure-identity>=1.15.0",
+    "openai>=1.30.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "black>=24.0.0",
+    "flake8>=7.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
